@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding-top: 7px;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./images/bg\ option2.png)
+}
+
+@font-face {
+    font-family: writing;
+    src: url(./fonts/PlaywriteDESAS-Regular.ttf);
+}
+
+header {
+    width: 100%;
+    height: 15vh;
+    background-color: pink;
+    color: antiquewhite;
+    border-radius: 20px 20px 20px 20px;
+    box-shadow: 2px 2px 5px black;
+    display: flex;
+    justify-content: space-around;
+}
+
+.main {
+    font-family: writing;
+    color: #331521;
+    text-shadow: 2px 2px white;
+    font-size: 30px;
+    position: relative;
+    left: -60px;
+}
+
+span {
+    position: relative;
+    top: -20px;
+}
+
+.logo {
+    width: 70px;
+    height: 75px;
+    position: relative;
+    bottom: 7px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    padding-top: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+li {
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+    color: #381b27;
+}
